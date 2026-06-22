@@ -1,0 +1,80 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing-border-box;
+}
+.signupimage img{
+    width: 95%;
+    height: 95%;
+    border-radius: 10px;
+}
+body{
+    display: flex;
+    align-items: center;
+    margin-top: 4rem;
+    height: 100vh;
+}
+.signupimage{
+    flex: 1;
+}
+
+.signup-container{
+    max-width: 1200px;
+    width: 100%;
+    margin: 0 auto;
+    display: flex;
+    gap: 2rem;
+}
+.signup-content{
+    margin-top: 2rem;
+    margin: 7rem 0;
+    flex: 1;
+}
+.signup-heading{
+    font-size: 3rem;
+}
+.signup-paragraph{
+    color: grey;
+
+}
+.form-container{
+    margin-top: 1.5rem;
+}
+label{
+    color: black;
+    font-family: 'Times New Roman', Times, serif;
+}
+input[type="text"]{
+    padding: 15px 20px;
+    width: 100%;
+    border-radius: 10px;
+    margin-top: 15px;
+}
+input[type="password"]{
+    padding: 15px 20px;
+    width: 100%;
+    border-radius: 10px;
+     margin-top: 15px;
+}
+.secondInput{
+    margin: 1rem 0;
+}
+.signup-btn{
+    display: block;
+    background-color: orange;
+    max-width: 400px;
+    margin: 15px auto;
+    border-radius: 7px;
+    padding: 10px 15px;
+    border: 0;
+    outline: 0;
+}
+.login{
+    text-align: end;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 1rem;
+}
+a{
+    text-decoration: underline;
+    color: black;
+}
