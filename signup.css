@@ -1,11 +1,10 @@
 *{
     margin: 0;
     padding: 0;
-    box-sizing-border-box;
+    box-sizing: border-box;
 }
 .signupimage img{
-    width: 95%;
-    height: 95%;
+    width: 100%;
     border-radius: 10px;
 }
 body{
@@ -77,4 +76,43 @@ input[type="password"]{
 a{
     text-decoration: underline;
     color: black;
+}
+
+/* Responsive screen sizing */
+@media(max-width:768px){
+body{
+    display: flex;
+    margin-top: 7rem;
+    align-items: center;
+}
+.signup-container{
+    width: 100%;
+    margin: 0;
+    display: flex;
+    gap: 2rem;
+    flex-wrap: wrap;
+    flex-direction: column;
+    padding: 0 15px;
+}
+.signupimage img{
+    width: 100%;
+    border-radius: 10px;
+
+}
+.signup-content{
+    flex: 1;
+    margin-top: 15px
+    
+}
+}
+@media(max-width:480px){
+.signup-container{
+    
+    width: 100%;
+    margin: 0 ;
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    padding: 0 15px;
+}
 }
